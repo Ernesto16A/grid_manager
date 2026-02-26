@@ -1,0 +1,25 @@
+=== PROJECT: [GAME NAME] TODO LIST ===
+
+[ ] CORE DATA BALANCE (data_settings.py)
+    - [ ] Set realistic Unlock Fees for Lumberyard vs. Well.
+    - [ ] Balance Crafting Costs (ensure Stone/Wood loops aren't too fast).
+    - [ ] Map out the tech tree (e.g., must unlock Lumberyard before Tool Bench).
+
+[ ] WATER SYSTEM LOGIC
+    - [ ] Decide: Passive thirst regen vs. Active "Use" command on Wells.
+    - [ ] Implement Well proximity check (interaction distance).
+
+[ ] UI POLISH
+    - [ ] Implement hover tooltips for resource icons (S = Stone, W = Wood).
+    - [ ] Add a "Crafting..." progress bar/timer so it's not instant.
+
+[ ] PLACEMENT RULES
+    - [ ] Tile collision: Prevent building on top of trees/rocks.
+
+[ ] PERSISTENCE (Saving/Loading)
+    - [ ] Ensure 'unlocked_blueprints' list is saved to file.
+    - [ ] Ensure 'crafted_stock' dictionary is saved to file.
+
+[ ] BUGS / REFACTORS
+    - [ ] Check for memory leaks on UI tab switching.
+    - [ ] Cleanup core_input mouse_button constants (use pygame.BUTTON_LEFT).

@@ -1,0 +1,15 @@
+# Virtual Environment (Very important to ignore this!)
+.venv/
+venv/
+ENV/
+
+# Python internal junk
+__pycache__/
+*.pyc
+
+# PyCharm/Editor settings
+.idea/
+.vscode/
+
+# Personal Save Data
+a_savegame.json
